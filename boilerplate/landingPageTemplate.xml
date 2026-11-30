@@ -16,7 +16,6 @@
       <header id="site-header" class="site-masthead">
         <a href="#content" class="skip-link"><?skip-link?></a>
         <div class="nav-wrapper">
-          <?mobile-header-splash?>
           <div class="button-wrapper">
             <button id="site-menu-toggle" class="popover-nav-open" type="button" popovertarget="site-navigation" popovertargetaction="toggle" aria-controls="site-navigation" aria-haspopup="true" aria-expanded="false">
               <span class="nav-toggle-label"><?nav-toggle-label?></span>
@@ -30,28 +29,27 @@
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6 6 18M6 6l12 12" />
                 </svg>
               </button>
-              <!-- Commenting out the nav for now -->
-              <!--<div class="popover-group-container">
+              <div class="popover-group-container">
                 <div class="popover-header">
                   <p class="popover-header-text"><?siteTitle?></p>
                 </div>
                 <ul class="popover-nav-items"><?navigation?></ul>
-              </div>-->
+              </div>
             </nav>
           </div>
         </div>
       </header>
-      <main id="content">
+      <main id="content" tabindex="-1">
         <div class="top-logo-container-splash">
           <header class="splash-header-stack">
             <?uvic-logo?>
-            <h1 class="site-title"><?siteTitle?></h1>
+            <h1 class="site-title" tabindex="0"><?siteTitle?></h1>
             <!--<h2 class="pre-title"><?preTitle?></h2>-->
             <!--<h3 class="sub-title">Conference for <?organizationName?></h3>-->
             <!--<p class="location-one"><?place?></p>-->
             <!--<p class="date"><?date?></p>-->
             <br/>
-            <h2 class="cfp-heading">Calls for Papers</h2>
+            <h2 class="cfp-heading" tabindex="0">Calls for Papers</h2>
             <?conference-cfps?>
           </header>
         </div>

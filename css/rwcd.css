@@ -2068,8 +2068,8 @@ body.splash {
 }
 
 #index .popover-nav-items .item {
-  color: var(--nav-items-font-color);
-  background: var(--nav-items-bg-color);
+  color: #fff;
+  background: transparent;
 }
 
 html:not(#index) .page-wrapper {
@@ -2102,6 +2102,7 @@ header {
 @media (width >= 768px) {
   #index #site-navigation {
     background-color: transparent;
+    display: none;
   }
 }
 
@@ -2291,6 +2292,17 @@ header {
 
 .cfp-heading {
   color: #fff;
+}
+
+.site-title:focus-visible,
+.cfp-heading:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 0.35rem;
+}
+
+.conference-date:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 0.35rem;
 }
 
 .landing-page-link {

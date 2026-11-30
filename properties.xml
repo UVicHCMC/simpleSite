@@ -146,9 +146,9 @@
   <!-- Conference links and dates displayed on the landing page. -->
   <conference-cfps>
     <items>
-      <item><a class="landing-page-link" href="cwca_accr_cfp.html">CWCA/ACCR</a><span class="conference-date">May 25–27</span></item>
-      <item><a class="landing-page-link" href="casdw_acr_cfp.html">CASDW/ACR</a><span class="conference-date">May 25–27</span></item>
-      <item><a class="landing-page-link" href="rhetcanada_cfp.html">RhetCanada</a><span class="conference-date">May 26–28</span></item>
+      <item><a class="landing-page-link" href="cwca_accr_cfp.html">CWCA/ACCR</a><span class="conference-date" tabindex="0">May 25–27</span></item>
+      <item><a class="landing-page-link" href="casdw_acr_cfp.html">CASDW/ACR</a><span class="conference-date" tabindex="0">May 25–27</span></item>
+      <item><a class="landing-page-link" href="rhetcanada_cfp.html">RhetCanada</a><span class="conference-date" tabindex="0">May 26–28</span></item>
     </items>
   </conference-cfps>
   <!-- For div.popover-nav-items. Replace these with your actual navigation items.
