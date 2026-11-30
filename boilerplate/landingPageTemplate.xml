@@ -41,13 +41,13 @@
       </header>
       <main id="content" tabindex="-1">
         <div class="top-logo-container-splash">
-          <header class="splash-header-stack">
+          <header class="splash-header-stack">                                                                
             <?uvic-logo?>
             <h1 class="site-title" tabindex="0"><?siteTitle?></h1>
             <!--<h2 class="pre-title"><?preTitle?></h2>-->
             <!--<h3 class="sub-title">Conference for <?organizationName?></h3>-->
             <!--<p class="location-one"><?place?></p>-->
-            <!--<p class="date"><?date?></p>-->
+            <p class="date"><?date?></p>
             <br/>
             <h2 class="cfp-heading" tabindex="0">Calls for Papers</h2>
             <?conference-cfps?>
