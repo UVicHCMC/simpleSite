@@ -133,7 +133,7 @@
           </div>
         </article>
       </li> -->
-      <li>
+      <!--<li xmlns="http://www.w3.org/1999/xhtml">
         <article class="event-container calendar-event" aria-labelledby="event-december-1-title">
           <time class="event-date" datetime="2026-12-01">
             <span class="event-weekday">Tuesday</span>
@@ -147,7 +147,7 @@
             <a class="event-button" href="https://events.uvic.ca/event/112099-cspt-2026-social-symposium-feat-new-faculty">Event details</a>
           </div>
         </article>
-      </li>
+      </li>-->
       <li>
         <article class="event-container calendar-event" aria-labelledby="event-december-3-title">
           <time class="event-date" datetime="2026-12-03">
