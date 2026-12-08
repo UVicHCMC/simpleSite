@@ -1928,3 +1928,778 @@ a.subscribe-button,
 figure .portrait {
     inline-size: 50%;
 }
+
+// Enhanced navigation dropdowns
+
+#mainMenu .nav-dropdown {
+position: relative;
+
+summary {
+padding: 0.6rem 0;
+
+&:hover {
+text-decoration: underline;
+text-underline-offset: 4px;
+}
+}
+
+details[open] > summary {
+text-decoration: underline;
+text-underline-offset: 4px;
+}
+
+ul {
+display: flex;
+flex-direction: column;
+gap: 0.25rem;
+padding: 0.5rem;
+list-style: none;
+
+li {
+width: 100%;
+margin: 0;
+padding: 0;
+}
+
+li a {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0.85rem 1rem;
+color: #10210d;
+font-size: 1rem;
+font-weight: 350;
+text-decoration: none;
+white-space: nowrap;
+
+&::after {
+content: "\203A";
+font-size: 1.2rem;
+margin-left: 1.5rem;
+color: #244a73;
+}
+
+border-radius: 5px;
+transition: background-color 0.15s ease;
+
+&:hover,
+&:focus-visible {
+background-color: #e5edf5;
+text-decoration: none;
+}
+}
+}
+
+@media (width > $tablet) {
+ul {
+position: absolute;
+top: 100%;
+left: 0;
+min-width: 245px;
+width: max-content;
+background-color: #ffffff;
+border: 1px solid #244a73;
+border-top: 3px solid #244a73;
+border-radius: 6px;
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+z-index: 100;
+}
+
+&:nth-last-child(2) ul {
+left: auto;
+right: 0;
+}
+
+details[open] > ul {
+animation: dropdownReveal 0.18s ease-out;
+}
+}
+}
+
+@keyframes dropdownReveal {
+from {
+opacity: 0;
+transform: translateY(-6px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+#mainMenu .nav-dropdown * {
+animation: none;
+transition: none;
+}
+}
+
+
+// ==========================================
+// HUMS Week 2027
+// ==========================================
+
+.hums-hero {
+  background-color: var(--blue-400);
+  color: white;
+  padding-block: 4rem;
+
+  .page-hero-content {
+    padding-block: 1.5rem;
+  }
+
+  h1 {
+    color: white;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    margin: 0.75rem 0;
+    font-weight: 700;
+  }
+
+  .hums-hero-date {
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    margin: 0.5rem 0;
+    color: white;
+  }
+
+  .hums-hero-description {
+    font-size: 1.1rem;
+    max-width: 650px;
+    margin-top: 1rem;
+    color: white;
+  }
+}
+
+.hums-eyebrow {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin: 0;
+}
+
+// Programme date navigation
+
+.hums-date-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background-color: color-mix(in srgb, var(--blue-400) 8%, white);
+  border-bottom: 2px solid var(--blue-400);
+  margin-block: 1.5rem 3rem;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 1.25rem 0.5rem;
+    color: var(--blue-400);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+
+    &:not(:last-child) {
+      border-right: 1px solid
+        color-mix(in srgb, var(--blue-400) 20%, white);
+    }
+
+    &:hover,
+    &:focus-visible {
+      background-color: color-mix(in srgb, var(--blue-400) 15%, white);
+      text-decoration: none;
+    }
+
+    strong {
+      font-size: clamp(1rem, 2.5vw, 1.5rem);
+      font-weight: 700;
+    }
+
+    span {
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// Main programme
+
+.hums-programme {
+  padding-block: 1rem 3rem;
+
+  > h2 {
+    color: var(--blue-400);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin-bottom: 2.5rem;
+  }
+}
+
+.hums-event {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding-bottom: 3rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid #d8e0e7;
+  scroll-margin-top: 2rem;
+
+  &:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+}
+
+// Alternating poster position
+
+.hums-event-reverse {
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+
+  .hums-event-poster {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .hums-event-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+// Event posters
+
+.hums-event-poster {
+  margin: 0;
+  min-width: 0;
+
+  a {
+    display: block;
+    text-decoration: none;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    transition: box-shadow 0.2s ease;
+  }
+
+  a:hover img,
+  a:focus-visible img {
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.18);
+  }
+
+  figcaption {
+    text-align: center;
+    color: #66717b;
+    font-size: 0.8rem;
+    margin-top: 0.75rem;
+  }
+}
+
+// Event information
+
+.hums-event-content {
+  min-width: 0;
+
+  h3 {
+    color: var(--blue-400);
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    line-height: 1.3;
+    margin: 0.5rem 0 1rem;
+  }
+
+  > p {
+    line-height: 1.7;
+  }
+}
+
+.hums-event-label {
+  color: var(--blue-400);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.hums-speakers {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.hums-event-meta {
+  border-left: 3px solid var(--blue-400);
+  padding-left: 1rem;
+  margin-block: 1.25rem;
+
+  p {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+  }
+}
+
+.hums-admission {
+  color: #000000;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-block: 1rem;
+}
+
+// Expandable descriptions and biographies
+
+.hums-expandable {
+  border-bottom: 1px solid #d8e0e7;
+  margin-block: 0.5rem;
+
+  summary {
+    cursor: pointer;
+    color: var(--blue-400);
+    font-weight: 500;
+    padding: 0.85rem 0;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+
+  &[open] {
+    padding-bottom: 1rem;
+  }
+
+  p,
+  li {
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+
+  ul {
+    padding-left: 1.5rem;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+}
+
+// Event buttons
+
+a.hums-button {
+  display: inline-block;
+  background-color: var(--blue-400);
+  border: 1px solid var(--blue-400);
+  color: white;
+  padding: 0.75rem 1.3rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: background-color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: color-mix(in srgb, var(--blue-400) 85%, black);
+    color: white;
+    text-decoration: none;
+  }
+}
+
+// Unessay call for submissions
+
+.hums-submissions {
+  background-color: var(--blue-400);
+  color: white;
+  padding-block: 3.5rem;
+
+  .hums-submissions-inner {
+    padding-block: 1rem;
+  }
+
+  h2 {
+    color: white;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0.75rem 0;
+  }
+
+  h3 {
+    color: white;
+  }
+
+  p {
+    color: white;
+    line-height: 1.7;
+  }
+
+  .hums-eyebrow {
+    color: white;
+    opacity: 0.9;
+  }
+}
+
+// Competition prizes
+
+.hums-prizes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 2rem;
+}
+
+.hums-prize {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding: 1.75rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 5px;
+
+  strong {
+    font-size: 2.5rem;
+    color: white;
+  }
+
+  span {
+    font-size: 1rem;
+    color: white;
+  }
+
+  small {
+    font-size: 0.8rem;
+    color: white;
+    opacity: 0.8;
+  }
+}
+
+// Submission deadline
+
+.hums-deadline {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  padding-top: 1.5rem;
+
+  h3 {
+    font-size: 1.7rem;
+    margin-block: 0.5rem;
+  }
+
+  p a {
+    color: white;
+    text-decoration: underline;
+  }
+}
+
+.hums-submission-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+a.hums-button-light {
+  background-color: white;
+  border-color: white;
+  color: var(--blue-400);
+
+  &:hover,
+  &:focus-visible {
+    background-color: #e5edf5;
+    color: var(--blue-400);
+  }
+}
+
+a.hums-button-outline {
+  background-color: transparent;
+  border-color: white;
+  color: white;
+
+  &:hover,
+  &:focus-visible {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+  }
+}
+
+// Mobile layout
+
+@media (width <= $tablet) {
+
+  .hums-hero {
+    padding-block: 2rem;
+  }
+
+  .hums-event,
+  .hums-event-reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+
+    .hums-event-poster,
+    .hums-event-content {
+      grid-column: auto;
+      grid-row: auto;
+    }
+  }
+
+  .hums-event-poster {
+    max-width: 420px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .hums-prizes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hums-prize {
+    padding: 1.25rem;
+  }
+
+  .hums-submissions {
+    padding-block: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hums-date-bar a,
+  .hums-event-poster img,
+  a.hums-button {
+    transition: none;
+  }
+}
+// Match HUMS Week typography with the Commons website
+
+.hums-hero {
+h1 {
+font-family: "Glacial Indifference", sans-serif;
+font-weight: 400;
+}
+
+.hums-hero-date,
+.hums-hero-description,
+.hums-eyebrow {
+font-family: var(--font-sans);
+font-weight: 400;
+}
+}
+
+.hums-programme,
+.hums-submissions {
+h2,
+h3 {
+font-family: var(--font-sans);
+font-weight: 400;
+}
+}
+
+.hums-date-bar,
+.hums-event-label,
+.hums-event-meta,
+.hums-speakers,
+.hums-expandable summary,
+.hums-button,
+.hums-prizes,
+.hums-eyebrow {
+font-family: var(--font-sans);
+}
+
+.hums-date-bar strong,
+.hums-event-label,
+.hums-speakers,
+.hums-expandable summary,
+a.hums-button {
+font-weight: 400;
+}
+// HUMS Week layout alignment fixes
+
+.main-wrapper > .hums-programme,
+    .main-wrapper > .hums-date-bar {
+    grid-column: breakout;
+    inline-size: 100%;
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    justify-self: center;
+    }
+
+    .main-wrapper > .hums-submissions {
+    grid-column: full;
+    margin-block-end: 0;
+
+    > .hums-submissions-inner {
+    grid-column: breakout;
+    inline-size: 100%;
+    max-inline-size: 1100px;
+    margin-inline: auto;
+    justify-self: center;
+    text-align: center;
+    }
+    }
+
+    .hums-hero h1 {
+    align-items: center;
+    text-align: center;
+    }
+
+    .hums-hero-description {
+    margin-inline: auto;
+    }
+
+    .hums-deadline {
+    max-inline-size: 800px;
+    margin-inline: auto;
+    }
+
+    .hums-submission-actions {
+    justify-content: center;
+    }
+
+    .hums-programme > h2 {
+    text-align: center;
+    }
+
+    // Remove the white gap above the footer
+    body:has(.hums-submissions) footer {
+    margin-block-start: 0;
+    }
+
+    // Visually distinguish submissions from footer HUMS Week
+
+    .hums-submissions {
+    background-color: color-mix(
+    in srgb, var(--blue-100) 15%, white
+    );
+    color: var(--blue-400);
+
+    h2,
+    h3,
+    p,
+    .hums-eyebrow {
+    color: var(--blue-400);
+    }
+
+    .hums-prize {
+    background-color: white;
+    border: 1px solid var(--blue-200);
+    box-shadow: var(--shadow-card-subtle);
+
+    strong,
+    span,
+    small {
+    color: var(--blue-400);
+    }
+    }
+
+    .hums-deadline {
+    border-top: 1px solid var(--blue-200);
+
+    p a {
+    color: var(--blue-400);
+    }
+    }
+
+    a.hums-button-light {
+    background-color: var(--blue-400);
+    border-color: var(--blue-400);
+    color: white;
+
+    &:hover,
+    &:focus-visible {
+    background-color: white;
+    color: var(--blue-400);
+    }
+    }
+
+    a.hums-button-outline {
+    background-color: transparent;
+    border-color: var(--blue-400);
+    color: var(--blue-400);
+
+    &:hover,
+    &:focus-visible {
+    background-color: var(--blue-400);
+    color: white;
+    }
+    }
+    }
+
+    .hums-intro {
+    text-align: center;
+    margin-block-start: 2rem;
+
+    h2 {
+    font-family: var(--font-sans);
+    font-size: var(--font-size-h2);
+    color: var(--blue-400);
+    margin: 0;
+    }
+    }
+    // Click-to-enlarge event posters
+
+    .hums-poster-trigger {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: zoom-in;
+
+    &:focus-visible {
+    outline: 3px solid var(--blue-400);
+    outline-offset: 4px;
+    }
+    }
+
+    .hums-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    max-width: 98vw;
+    max-height: 98vh;
+    padding: 0;
+    border: none;
+    background: transparent;
+    overflow: visible;
+
+    img {
+    display: block;
+    width: auto;
+    height: auto;
+    zoom: 1.33;
+    max-width: 77vw;
+    max-height: 77vh;
+    object-fit: contain;
+    border-radius: 4px;
+    }
+
+    &::backdrop {
+    background-color: rgba(0, 0, 0, 0.85);
+    cursor: zoom-out;
+    }
+    }
+
+    // Consistent HUMS Week typography
+
+    .hums-programme,
+    .hums-submissions,
+    .hums-date-bar,
+    .hums-intro {
+    font-family: var(--font-sans);
+
+    p,
+    li,
+    a,
+    span,
+    strong,
+    em,
+    small,
+    summary,
+    figcaption,
+    button {
+    font-family: var(--font-sans);
+    }
+    }

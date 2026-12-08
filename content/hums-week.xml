@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml"
+    id="root"
+    data-page-title="HUMS Week 2027"
+    data-meta-description="Explore the HUMS Week 2027 programme of events at the University of Victoria, February 1–5, 2027.">
+
+    <section class="page-hero full-bleed inherit-page-grid"
+        aria-labelledby="hums-heading">
+        <div class="page-hero-content">
+            <h1 id="hums-heading">Critical Humanities Commons
+                <span class="sub-title">HUMS Week 2027</span>
+            </h1>
+        </div>
+    </section>
+
+    <div class="hums-intro breakout">
+        <h2>1-5 February 2027</h2>
+    </div>
+
+    <!-- Programme navigation -->
+    <nav class="hums-date-bar content-width" aria-label="HUMS Week programme">
+        <a href="#hums-keynote">
+            <strong>02 FEB</strong>
+            <span>Keynote</span>
+        </a>
+        <a href="#hums-roundtable">
+            <strong>03 FEB</strong>
+            <span>Roundtable</span>
+        </a>
+        <a href="#hums-unessay">
+            <strong>04 FEB</strong>
+            <span>Unessay</span>
+        </a>
+    </nav>
+
+    <section class="hums-programme content-width"
+        aria-labelledby="programme-heading">
+
+        <h2 id="programme-heading">Programme of Events</h2>
+
+        <!-- Tuesday: Keynote -->
+        <article class="hums-event" id="hums-keynote">
+
+            <figure class="hums-event-poster">
+                <button type="button" class="hums-poster-trigger"
+                    popovertarget="keynote-preview">
+                    <img src="images/hums-keynote.webp"
+                        alt="Keynote event poster"/>
+                </button>
+
+                <div id="keynote-preview" class="hums-lightbox" popover="auto">
+                    <img src="images/hums-keynote.webp"
+                        alt="Full-size keynote poster"/>
+                </div>
+
+                <figcaption>Select poster to enlarge</figcaption>
+            </figure>
+
+            <div class="hums-event-content">
+                <p class="hums-event-label">Tuesday, February 2 · Keynote</p>
+
+                <h3>A Conversation on Gender, Trans Lives, and Identity</h3>
+
+                <p class="hums-speakers">
+                    With Dr. Kristen Schilt and Dr. Jules Gill-Peterson
+                </p>
+
+                <div class="hums-event-meta">
+                    <p><strong>Time:</strong> 3:00–5:00pm</p>
+                    <p><strong>Location:</strong> David Strong Building C103 &amp; Zoom</p>
+                </div>
+
+                <p>Join Dr. Kristen Schilt and Dr. Jules Gill-Peterson as they discuss why we should dust off mid-twentieth century sociological studies of trans lives to make sense of the historical present.</p>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>About the conversation</summary>
+
+                    <p>Once upon a time, in the 1950s and 1960s, sociologists were fascinated by transsexuals—people who change their sex. Researchers were curious how transsexuals pulled off such a fundamental change in the physical and social self, what happened when they failed, and what both revealed about the dramas and patterns of modern life.</p>
+
+                    <p>Although their work was extraordinarily influential in their time, their sociological methods, preoccupations, and insights are not nearly as present in present-day humanities approaches to gender, including transgender studies. In conversation, Kristen Schilt and Jules Gill-Peterson will return to mid-century sociology to explore what studying the history of gender can teach us today.</p>
+                </details>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>About Dr. Kristen Schilt</summary>
+
+                    <p>Dr. Kristen Schilt is Associate Professor in the Department of Sociology at the University of Chicago. Her research interests center on sociology of gender and sexualities, the sociology of culture, and the sociology of work and occupations. A central focus of her work is finding new ways to make visible the taken-for-granted cultural assumptions about gender and sexuality that serve to naturalize and reproduce social inequality.</p>
+
+                    <p>She has written extensively about the experiences of transgender people in the United States and about the development of transgender studies as a field in sociology. Her work also explores qualitative research methods in sociology, and feminist and queer cultural movements. In addition to her academic writing, she has co-directed a documentary short and feature film with Chase Joynt, titled <em>Framing Agnes</em>, about their archival research into the history of transgender research in 1950s sociology. From 2017–2023, Schilt served as the faculty director for the Center for the Study of Gender &amp; Sexuality at the University of Chicago.</p>
+
+                    <p>Schilt is the author of <em>Just One of the Guys? Transgender Men and the Persistence of Gender Inequality</em> (University of Chicago Press). Until the 2000s, transgender people met with legal, medical, and social opposition when they sought to transition on the job. As “blue states” such as California started to put transgender workplace protections into place, however, the demand for safe, supported workplace transitions became a central tenet of transgender rights movements and a touchstone for cultural anxieties about gender and sexuality—particularly in “red states” such as Texas.</p>
+
+                    <p>Drawing on in-depth interviews and observational data, Schilt brings empirical weight to social constructionist theories of gender by documenting the workplace experiences of transgender men in Southern California and in Central Texas. Most of the men she interviewed started their career trajectories when they were still living as women. As men at work, they often met with unexpected experiences. Some men, particularly men in blue collar jobs, faced resistance from employers and co-workers who had little prior knowledge about transgender identities. Men of color found that they were racialized in new, dangerous ways. But, for many white trans men, they found they received greater recognition and more authority at work than they had previously—even when they stayed in the same job and worked with the same people.</p>
+                </details>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>About Dr. Jules Gill-Peterson</summary>
+
+                    <p>Dr. Jules Gill-Peterson is a Canadian historian specializing in transgender history and Professor and Chair in Transgender Studies at the University of Victoria. She is known for examining how science, medicine, race, and politics shape trans embodiment. A former Johns Hopkins associate professor and co-editor of <em>Transgender Studies Quarterly</em>, she has held fellowships at Harvard’s Radcliffe Institute, ACLS, and the Kinsey Institute, and her forthcoming works explore class, DIY transition histories, and transgender liberalism.</p>
+
+                    <p>Dr. Gill-Peterson is a leading expert in transgender history, including the history of transgender medicine, culture, and politics. She is the author of <em>Histories of the Transgender Child</em> (University of Minnesota Press, 2018), the first scholarly work to establish the long history of transgender childhood and challenge prevailing assumptions about its novelty. The book received the Lambda Literary Award for Transgender Nonfiction and the Children’s Literature Association Book Award and has become a foundational text in the field.</p>
+
+                    <p>Her subsequent book, <em>A Short History of Trans Misogyny</em> (Verso, 2024), further demonstrates her command of the theoretical and historical dimensions of transgender experience. She previously served as a general co-editor of <em>TSQ: Transgender Studies Quarterly</em>, the flagship journal of the discipline, and has held prestigious fellowships at the Radcliffe Institute for Advanced Study at Harvard University, the American Council of Learned Societies, and the Kinsey Institute. Her next book, <em>Transgender Liberalism: How an Elite Class Shaped an Identity</em>, will be published by Harvard University Press next year.</p>
+                </details>
+
+                <p class="hums-admission">This event is free to all.</p>
+
+                <a class="hums-button"
+                    href="https://events.uvic.ca/humanities/event/111814-a-conversation-on-gender-trans-lives-and-identity"
+                    target = "_blank">
+                    Event details →
+                </a>
+            </div>
+        </article>
+
+        <!-- Wednesday: Roundtable -->
+        <article class="hums-event hums-event-reverse" id="hums-roundtable">
+
+            <figure class="hums-event-poster">
+                <button type="button" class="hums-poster-trigger"
+                    popovertarget="roundtable-preview">
+                    <img src="images/hums-roundtable.webp"
+                        alt="Roundtable event poster"/>
+                </button>
+
+                <div id="roundtable-preview" class="hums-lightbox" popover="auto">
+                    <img src="images/hums-roundtable.webp"
+                        alt="Full-size roundtable poster"/>
+                </div>
+
+                <figcaption>Select poster to enlarge</figcaption>
+            </figure>
+
+            <div class="hums-event-content">
+                <p class="hums-event-label">Wednesday, February 3 · Roundtable</p>
+
+                <h3>What is Gender, Now?</h3>
+
+                <div class="hums-event-meta">
+                    <p><strong>Time:</strong> 3:30–5:00pm</p>
+                    <p><strong>Location:</strong> Critical Humanities Commons &amp; Zoom</p>
+                </div>
+
+                <p>Join us for an engaging interdisciplinary conversation about the meanings, challenges, and possibility of gender in today’s world.</p>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>About the roundtable</summary>
+
+                    <p>Across the globe, debates about gender can be consequential. They shape political movements, define struggles for human rights, address questions of racial and social justice, and account for the everyday experiences of individuals. From the rise of anti-gender movements and growing challenges to LGBTQ+ rights, to ongoing struggles against racialized and gender-based inequalities, the politics of gender remain deeply connected to questions of power and belonging.</p>
+
+                    <p>Even in British Columbia, the government’s decision in November 2026 to immediately remove Sexual Orientation and Gender Identity (SOGI 123) resources from websites and schools reflects a worrying trend.</p>
+
+                    <p>This roundtable brings together scholars from across campus to explore what gender means in this present moment. What is at stake when gender diversity and inclusion become sites of political contestation and how does it shape our present reality and just futures?</p>
+                </details>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>Participants and moderator</summary>
+
+                    <ul>
+                        <li>Feng Xu (Political Science)</li>
+                        <li>Annalee Lepp (Gender Studies)</li>
+                        <li>Anita Girvan (Gender Studies)</li>
+                        <li>Sujin Lee (Pacific and Asian Studies)</li>
+                        <li>Laura Parisi (Gender Studies / Political Science)</li>
+                        <li>Pierre-Luc Landry (French &amp; Francophone Studies)</li>
+                    </ul>
+
+                    <p><strong>Moderated by:</strong> Davina Bhandar (Gender Studies)</p>
+                </details>
+
+                <p class="hums-admission">This event is free to all.</p>
+
+                <a class="hums-button"
+                    href="https://events.uvic.ca/humanities/event/113727-roundtable-what-is-gender-now"
+                    target = "_blank">
+                    Event details →
+                </a>
+            </div>
+        </article>
+
+        <!-- Thursday: Unessay -->
+        <article class="hums-event" id="hums-unessay">
+
+            <figure class="hums-event-poster">
+                <button type="button" class="hums-poster-trigger"
+                    popovertarget="unessay-preview">
+                    <img src="images/hums-unessay.webp"
+                        alt="Unessay competition poster"/>
+                </button>
+
+                <div id="unessay-preview" class="hums-lightbox" popover="auto">
+                    <img src="images/hums-unessay.webp"
+                        alt="Full-size Unessay poster"/>
+                </div>
+
+                <figcaption>Select poster to enlarge</figcaption>
+            </figure>
+
+            <div class="hums-event-content">
+                <p class="hums-event-label">Thursday, February 4 · Competition</p>
+
+                <h3>Unessay Competition</h3>
+
+                <div class="hums-event-meta">
+                    <p><strong>Time:</strong> 6:30–7:45pm</p>
+                    <p><strong>Location:</strong> Zoom</p>
+                </div>
+
+                <p class="hums-speakers">Express your research with complete freedom of form. Submit your Unessay creation.</p>
+
+                <p>Students compete for top prizes (including audience favourite) by presenting their research through any creative form of expression that is not an essay. Presided by a panel of Humanities faculty judges.</p>
+
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>Eligibility</summary>
+
+                    <p>This competition is open to all students registered in a humanities course during the period January to December 2026. The unessay should clearly relate to a humanities topic but need not arise directly from a particular course or project. Unessays that have been submitted as assignments in a humanities course are eligible.</p>
+
+                    <p>Both undergraduate and graduate students are welcome to compete. Submissions can be solo or team efforts.</p>
+                </details>
+
+                <details class="hums-expandable" id="hums-competition-rules" name="hums-accordion">
+                    <summary>Competition rules</summary>
+
+                    <ul>
+                        <li>This is a virtual competition and will be held on Zoom. Accordingly, submissions will all be virtual.</li>
+                        <li>Each competitor/team has a maximum of 4 minutes to present, and submissions must fall within this time constraint in order to be considered. That is, submissions should be competition ready.</li>
+                        <li>Submissions such as embroidery, photography, painting, or sculpture must be accompanied by an explanatory text that explains their significance as a research project. This explanation may be presented at competition or the project may be accompanied by recorded audio; such unessays should be submitted as high-quality digital images (still or moving).</li>
+                        <li>Finalists will showcase their project at the Critical Humanities Commons during HUMS Week and for the remainder of February.</li>
+                        <li>All finalists must be present at the live Zoom competition in order to be eligible. For team finalists, at least one member of the team must be present.</li>
+                    </ul>
+
+                    <p>Candidates must be present on Zoom at 6:10pm at the latest on the day of the competition to participate.</p>
+                </details>
+
+                <a class="hums-button"
+                    href="https://events.uvic.ca/humanities/event/113742-unessay-competition"
+                    target = "_blank">
+                    Event details →
+                </a>
+            </div>
+        </article>
+    </section>
+
+    <!-- Unessay call for submissions -->
+    <section class="hums-submissions full-bleed inherit-page-grid"
+        aria-labelledby="hums-submissions-heading">
+
+        <div class="hums-submissions-inner content-width">
+
+            <p class="hums-eyebrow">Call for submissions</p>
+
+            <h2 id="hums-submissions-heading">Research beyond the essay.</h2>
+
+            <p>Get creative.</p>
+
+            <div class="hums-prizes">
+                <div class="hums-prize">
+                    <strong>$300</strong>
+                    <span>Excellence in Humanistic Creative</span>
+                    <small>Decided by judges</small>
+                </div>
+
+                <div class="hums-prize">
+                    <strong>$150</strong>
+                    <span>Courageous Creativity</span>
+                    <small>Decided by judges</small>
+                </div>
+
+                <div class="hums-prize">
+                    <strong>$150</strong>
+                    <span>Audience Favourite</span>
+                    <small>Decided by Zoom poll</small>
+                </div>
+            </div>
+
+            <div class="hums-deadline">
+                <p class="hums-eyebrow">Submission deadline</p>
+                <h3>Monday, January 11, 2027</h3>
+                <p>Submissions must be received by midnight.</p>
+
+                <p>All submissions should be sent to the Associate Dean Academic, care of <a href="mailto:lindsaymair@uvic.ca">lindsaymair@uvic.ca</a>, with the subject line “Submission: Unessay Competition.”</p>
+
+                <div class="hums-submission-actions">
+                    <a class="hums-button hums-button-light"
+                        href="mailto:lindsaymair@uvic.ca?subject=Submission%3A%20Unessay%20Competition">
+                        Submit your Unessay →
+                    </a>
+
+                    <a class="hums-button hums-button-outline"
+                        href="https://events.uvic.ca/humanities/event/113742-unessay-competition"
+                        target = "_blank">
+                        Competition details →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</div>
+<!--end of root-->
+

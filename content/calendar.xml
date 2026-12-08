@@ -148,7 +148,7 @@
           </div>
         </article>
       </li>-->
-      <li>
+      <!--<li xmlns="http://www.w3.org/1999/xhtml">
         <article class="event-container calendar-event" aria-labelledby="event-december-3-title">
           <time class="event-date" datetime="2026-12-03">
             <span class="event-weekday">Thursday</span>
@@ -162,8 +162,8 @@
             <a class="event-button" href="https://events.uvic.ca/event/112774-tapestry-of-life-circle-of-biodiversity">Event details</a>
           </div>
         </article>
-      </li>
-      <li>
+      </li>-->
+      <!--<li xmlns="http://www.w3.org/1999/xhtml">
         <article class="event-container calendar-event" aria-labelledby="event-december-3-asian-title">
           <time class="event-date" datetime="2026-12-03">
             <span class="event-weekday">Thursday</span>
@@ -177,7 +177,7 @@
             <a class="event-button" href="https://events.uvic.ca/humanities/event/112614-25th-anniversary-of-asian-settler-colonial">Event details</a>
           </div>
         </article>
-      </li>
+      </li>-->
       <li>
         <article class="event-container calendar-event" aria-labelledby="event-january-26-title">
           <time class="event-date" datetime="2027-01-26">

@@ -75,7 +75,7 @@
             <de>Wählen Sie Ihre Sprache</de>
         </heading>
     </languageSelector>-->
-     
+
   <!--The element labels here follow CSS conventions. If you want to add an attribute to a specific element, add it as a child element. -->
 
   <!-- For nav.aria-label-->
@@ -151,27 +151,33 @@
     <item href="/">
       <en>Home</en>
     </item>
-    <item href="critical-encounters.html">
-      <en>Critical encounters</en>
-    </item>
-    <item href="our-space.html">
-      <en>Our space</en>
-    </item>
-    <!--<item href="research-hub.html">
-      <en>Research Hub</en>
-    </item>-->
-    <item href="public-hums-grants.html">
-      <en>Grants</en>
-    </item>
-    <item href="calendar.html">
-      <en>Calendar</en>
-    </item>
-    <item href="resources.html">
-      <en>Resources</en>
-    </item>
-    <item href="about.html">
+
+    <items>
+      <en>Events</en>
+      <item href="calendar.html">
+        <en>Calendar</en>
+      </item>
+      <item href="critical-encounters.html">
+        <en>Critical Encounters</en>
+      </item>
+      <item href="hums-week.html">
+        <en>HUMS Week</en>
+      </item>
+    </items>
+
+    <items>
       <en>About</en>
-    </item>
+      <item href="our-space.html">
+        <en>Our Space</en>
+      </item>
+      <item href="resources.html">
+        <en>Resources</en>
+      </item>
+      <item href="public-hums-grants.html">
+        <en>Grants</en>
+      </item>
+    </items>
+
     <item href="contact.html">
       <en>Contact</en>
     </item>

@@ -450,7 +450,7 @@
       <xsl:choose>
         <xsl:when test="self::items and not($isFooter) and item">
           <li class="nav-dropdown">
-            <details>
+            <details name="main-navigation">
               <summary><xsl:value-of select="(*[local-name() eq $lang], text()[normalize-space()])[1]"/></summary>
               <ul>
                 <xsl:for-each select="item">
