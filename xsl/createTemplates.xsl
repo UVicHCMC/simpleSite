@@ -206,7 +206,9 @@
       </xsl:when>
       
       <xsl:when test="$piName = 'navigation'">
-        <xsl:call-template name="build-navigation"/>
+        <xsl:call-template name="build-navigation">
+          <xsl:with-param name="isFooter" as="xs:boolean" select="exists(ancestor::xhtml:footer)"/>
+        </xsl:call-template>
       </xsl:when>
       
       <xsl:when test="$piName = 'docContent'">
@@ -437,22 +439,43 @@
        ============================================================ -->
   
   
-  <!-- Navigation menu -->
+  <xd:doc>
+    <xd:desc>Render navigation groups as disclosures, or as individual footer links.</xd:desc>
+    <xd:param name="isFooter">Whether the navigation is in the footer.</xd:param>
+    <xd:return>Navigation list items.</xd:return>
+  </xd:doc>
   <xsl:template name="build-navigation">
-    <xsl:for-each select="$properties/navigation/item">
-      <li>
-        <a class="item" href="{@href}">
-          <xsl:choose>
-            <xsl:when test="*[local-name() = $lang]">
-              <xsl:value-of select="*[local-name() = $lang]"/>
-            </xsl:when>
-            <xsl:otherwise>
-              <xsl:value-of select="text()"/>
-            </xsl:otherwise>
-          </xsl:choose>
-        </a>
-      </li>
+    <xsl:param name="isFooter" as="xs:boolean"/>
+    <xsl:for-each select="$properties/navigation/*[self::item or self::items]">
+      <xsl:choose>
+        <xsl:when test="self::items and not($isFooter) and item">
+          <li class="nav-dropdown">
+            <details>
+              <summary><xsl:value-of select="(*[local-name() eq $lang], text()[normalize-space()])[1]"/></summary>
+              <ul>
+                <xsl:for-each select="item">
+                  <xsl:call-template name="navigation-link"/>
+                </xsl:for-each>
+              </ul>
+            </details>
+          </li>
+        </xsl:when>
+        <xsl:when test="self::items">
+          <xsl:for-each select="item">
+            <xsl:call-template name="navigation-link"/>
+          </xsl:for-each>
+        </xsl:when>
+        <xsl:otherwise><xsl:call-template name="navigation-link"/></xsl:otherwise>
+      </xsl:choose>
     </xsl:for-each>
+  </xsl:template>
+
+  <xd:doc>
+    <xd:desc>Render the current navigation item as a localized link.</xd:desc>
+    <xd:return>A navigation list item.</xd:return>
+  </xd:doc>
+  <xsl:template name="navigation-link">
+    <li><a class="item" href="{@href}"><xsl:value-of select="(*[local-name() eq $lang], text()[normalize-space()])[1]"/></a></li>
   </xsl:template>
   
   <!-- ============================================================

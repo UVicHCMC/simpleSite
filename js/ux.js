@@ -96,6 +96,7 @@
     const focusableSelector = [
       "a[href]",
       "button:not([disabled])",
+      "summary",
       "[tabindex]:not([tabindex='-1'])"
     ].join(",");
 
