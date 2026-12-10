@@ -2669,7 +2669,6 @@ font-weight: 400;
     display: block;
     width: auto;
     height: auto;
-    zoom: 1.33;
     max-width: 77vw;
     max-height: 77vh;
     object-fit: contain;
@@ -2702,4 +2701,35 @@ font-weight: 400;
     button {
     font-family: var(--font-sans);
     }
+    }
+
+    .hums-event-content h4 {
+    font-family: var(--font-sans);
+    font-size: var(--font-size-h3);
+    color: var(--blue-400);
+    margin-block: 1.5rem 0.75rem;
+    }
+
+    .hums-event-content > ul {
+    padding-inline-start: 1.5rem;
+
+    li {
+    margin-block: 0.5rem;
+    line-height: 1.6;
+    }
+    }
+
+    // Reduce spacing above the footer on HUMS Week
+
+    .hums-programme {
+    padding-block-end: 0;
+    }
+
+    .hums-event:last-child {
+    padding-block-end: 0;
+    margin-block-end: 0;
+    }
+
+    body:has(.hums-programme) footer {
+    margin-block-start: 3rem;
     }

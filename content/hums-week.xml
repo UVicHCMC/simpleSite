@@ -107,13 +107,13 @@
                 <a class="hums-button"
                     href="https://events.uvic.ca/humanities/event/111814-a-conversation-on-gender-trans-lives-and-identity"
                     target = "_blank">
-                    Event details →
+                    Register Here →
                 </a>
             </div>
         </article>
 
         <!-- Wednesday: Roundtable -->
-        <article class="hums-event hums-event-reverse" id="hums-roundtable">
+        <article class="hums-event" id="hums-roundtable">
 
             <figure class="hums-event-poster">
                 <button type="button" class="hums-poster-trigger"
@@ -167,12 +167,12 @@
                     <p><strong>Moderated by:</strong> Davina Bhandar (Gender Studies)</p>
                 </details>
 
-                <p class="hums-admission">This event is free to all.</p>
+                <p class="hums-admission">This event is free to all. Register early to secure in-person space, which is limited.</p>
 
                 <a class="hums-button"
                     href="https://events.uvic.ca/humanities/event/113727-roundtable-what-is-gender-now"
                     target = "_blank">
-                    Event details →
+                    Register Here →
                 </a>
             </div>
         </article>
@@ -209,6 +209,14 @@
 
                 <p>Students compete for top prizes (including audience favourite) by presenting their research through any creative form of expression that is not an essay. Presided by a panel of Humanities faculty judges.</p>
 
+                <h4>Prizes</h4>
+
+                <ul>
+                    <li><strong>$300</strong> — Excellence in Humanistic Creative (decided by judges)</li>
+                    <li><strong>$150</strong> — Courageous Creativity (decided by judges)</li>
+                    <li><strong>$150</strong> — Audience Favourite (decided by Zoom poll)</li>
+                </ul>
+
                 <details class="hums-expandable" name="hums-accordion">
                     <summary>Eligibility</summary>
 
@@ -222,78 +230,39 @@
 
                     <ul>
                         <li>This is a virtual competition and will be held on Zoom. Accordingly, submissions will all be virtual.</li>
+
                         <li>Each competitor/team has a maximum of 4 minutes to present, and submissions must fall within this time constraint in order to be considered. That is, submissions should be competition ready.</li>
+
                         <li>Submissions such as embroidery, photography, painting, or sculpture must be accompanied by an explanatory text that explains their significance as a research project. This explanation may be presented at competition or the project may be accompanied by recorded audio; such unessays should be submitted as high-quality digital images (still or moving).</li>
+
                         <li>Finalists will showcase their project at the Critical Humanities Commons during HUMS Week and for the remainder of February.</li>
+
                         <li>All finalists must be present at the live Zoom competition in order to be eligible. For team finalists, at least one member of the team must be present.</li>
                     </ul>
 
                     <p>Candidates must be present on Zoom at 6:10pm at the latest on the day of the competition to participate.</p>
                 </details>
 
+                <details class="hums-expandable" name="hums-accordion">
+                    <summary>How to submit</summary>
+
+                    <ul>
+                        <li>All submissions should be sent to the Associate Dean Academic, care of
+                            <a href="mailto:lindsaymair@uvic.ca?subject=Submission%3A%20Unessay%20Competition">lindsaymair@uvic.ca</a>,
+                            with the subject line “Submission: Unessay Competition.”
+                        </li>
+
+                        <li><strong>To be considered, submissions must be received by midnight on Monday, January 11, 2027.</strong></li>
+                    </ul>
+                </details>
+
                 <a class="hums-button"
                     href="https://events.uvic.ca/humanities/event/113742-unessay-competition"
-                    target = "_blank">
-                    Event details →
+                    target="_blank">
+                    Register Here →
                 </a>
             </div>
         </article>
-    </section>
-
-    <!-- Unessay call for submissions -->
-    <section class="hums-submissions full-bleed inherit-page-grid"
-        aria-labelledby="hums-submissions-heading">
-
-        <div class="hums-submissions-inner content-width">
-
-            <p class="hums-eyebrow">Call for submissions</p>
-
-            <h2 id="hums-submissions-heading">Research beyond the essay.</h2>
-
-            <p>Get creative.</p>
-
-            <div class="hums-prizes">
-                <div class="hums-prize">
-                    <strong>$300</strong>
-                    <span>Excellence in Humanistic Creative</span>
-                    <small>Decided by judges</small>
-                </div>
-
-                <div class="hums-prize">
-                    <strong>$150</strong>
-                    <span>Courageous Creativity</span>
-                    <small>Decided by judges</small>
-                </div>
-
-                <div class="hums-prize">
-                    <strong>$150</strong>
-                    <span>Audience Favourite</span>
-                    <small>Decided by Zoom poll</small>
-                </div>
-            </div>
-
-            <div class="hums-deadline">
-                <p class="hums-eyebrow">Submission deadline</p>
-                <h3>Monday, January 11, 2027</h3>
-                <p>Submissions must be received by midnight.</p>
-
-                <p>All submissions should be sent to the Associate Dean Academic, care of <a href="mailto:lindsaymair@uvic.ca">lindsaymair@uvic.ca</a>, with the subject line “Submission: Unessay Competition.”</p>
-
-                <div class="hums-submission-actions">
-                    <a class="hums-button hums-button-light"
-                        href="mailto:lindsaymair@uvic.ca?subject=Submission%3A%20Unessay%20Competition">
-                        Submit your Unessay →
-                    </a>
-
-                    <a class="hums-button hums-button-outline"
-                        href="https://events.uvic.ca/humanities/event/113742-unessay-competition"
-                        target = "_blank">
-                        Competition details →
-                    </a>
-                </div>
-            </div>
-
-        </div>
     </section>
 </div>
 <!--end of root-->
