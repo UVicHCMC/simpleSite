@@ -193,21 +193,71 @@
           </div>
         </article>
       </li>
+      <!-- Individual HUMS Week events -->
       <li>
-        <article class="event-container calendar-event" aria-labelledby="event-february-2-title">
+        <article class="event-container calendar-event" aria-labelledby="event-hums-february-1-title">
+          <time class="event-date" datetime="2027-02-01">
+            <span class="event-weekday">Monday</span>
+            <span class="event-month">February</span>
+            <span class="event-day">1</span>
+            <span class="event-year">2027</span>
+          </time>
+          <img class="calendar-event-image" src="images/hums-after-agnes.webp" alt="" loading="lazy" decoding="async"/>
+          <div class="event-summary">
+            <h3 id="event-hums-february-1-title" class="calendar-event-title">After Agnes: A Retrospective in Trans Filmmaking by Dr Chase Joynt</h3>
+            <a class="event-button" href="https://events.uvic.ca/humanities/event/114137-after-agnes-a-retrospective-in-trans-filmmaking-by">Event details</a>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="event-container calendar-event" aria-labelledby="event-hums-february-2-title">
           <time class="event-date" datetime="2027-02-02">
             <span class="event-weekday">Tuesday</span>
             <span class="event-month">February</span>
             <span class="event-day">2</span>
             <span class="event-year">2027</span>
           </time>
-          <img class="calendar-event-image" src="images/hums-week2027.webp" width="200" height="200" alt="" loading="lazy" decoding="async"/>
+          <img class="calendar-event-image" src="images/hums-keynote.webp" alt="" loading="lazy" decoding="async"/>
           <div class="event-summary">
-            <h3 id="event-february-2-title" class="calendar-event-title">A Conversation on Gender, Trans Lives, and Identity</h3>
-            <a class="event-button" href="https://events.uvic.ca/event/111814-a-conversation-on-gender-trans-lives-and-identity">Event details</a>
+            <h3 id="event-hums-february-2-title" class="calendar-event-title">A Conversation on Gender, Trans Lives, and Identity</h3>
+            <a class="event-button" href="https://events.uvic.ca/humanities/event/111814-a-conversation-on-gender-trans-lives-and-identity">Event details</a>
           </div>
         </article>
       </li>
+
+      <li>
+        <article class="event-container calendar-event" aria-labelledby="event-hums-february-3-title">
+          <time class="event-date" datetime="2027-02-03">
+            <span class="event-weekday">Wednesday</span>
+            <span class="event-month">February</span>
+            <span class="event-day">3</span>
+            <span class="event-year">2027</span>
+          </time>
+          <img class="calendar-event-image" src="images/hums-roundtable.webp" alt="" loading="lazy" decoding="async"/>
+          <div class="event-summary">
+            <h3 id="event-hums-february-3-title" class="calendar-event-title">Roundtable: What is Gender, Now?</h3>
+            <a class="event-button" href="https://events.uvic.ca/humanities/event/113727-roundtable-what-is-gender-now">Event details</a>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="event-container calendar-event" aria-labelledby="event-hums-february-4-title">
+          <time class="event-date" datetime="2027-02-04">
+            <span class="event-weekday">Thursday</span>
+            <span class="event-month">February</span>
+            <span class="event-day">4</span>
+            <span class="event-year">2027</span>
+          </time>
+          <img class="calendar-event-image" src="images/hums-unessay.webp" alt="" loading="lazy" decoding="async"/>
+          <div class="event-summary">
+            <h3 id="event-hums-february-4-title" class="calendar-event-title">Unessay Competition</h3>
+            <a class="event-button" href="https://events.uvic.ca/humanities/event/113742-unessay-competition">Event details</a>
+          </div>
+        </article>
+      </li>
+      <!-- End of individual HUMS Week events -->
       <li>
         <article class="event-container calendar-event" aria-labelledby="event-february-9-title">
           <time class="event-date" datetime="2027-02-09">

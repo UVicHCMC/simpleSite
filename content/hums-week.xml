@@ -19,6 +19,10 @@
 
     <!-- Programme navigation -->
     <nav class="hums-date-bar content-width" aria-label="HUMS Week programme">
+    <a href="#hums-after-agnes">
+        <strong>01 FEB</strong>
+        <span>After Agnes</span>
+    </a>
         <a href="#hums-keynote">
             <strong>02 FEB</strong>
             <span>Keynote</span>
@@ -37,6 +41,49 @@
         aria-labelledby="programme-heading">
 
         <h2 id="programme-heading">Programme of Events</h2>
+
+        <!-- Monday: After Agnes -->
+        <article class="hums-event" id="hums-after-agnes">
+
+            <figure class="hums-event-poster">
+                <button type="button" class="hums-poster-trigger"
+                    popovertarget="after-agnes-preview">
+                    <img src="images/hums-after-agnes.webp"
+                        alt="After Agnes event poster"/>
+                </button>
+
+                <div id="after-agnes-preview" class="hums-lightbox" popover="auto">
+                    <img src="images/hums-after-agnes.webp"
+                        alt="Full-size After Agnes poster"/>
+                </div>
+
+                <figcaption>Select poster to enlarge</figcaption>
+            </figure>
+
+            <div class="hums-event-content">
+                <p class="hums-event-label">Monday, February 1 · Film Retrospective</p>
+
+                <h3>After Agnes: A Retrospective in Trans Filmmaking by Dr Chase Joynt</h3>
+
+                <div class="hums-event-meta">
+                    <p><strong>Time:</strong> 5:00–7:00pm</p>
+                    <p><strong>Location:</strong> Critical Humanities Commons (Clearihue C305)</p>
+                    <p><strong>Format:</strong> In-person only</p>
+                </div>
+
+                <p>Join filmmaker and Associate Professor of Gender Studies, Chase Joynt, for an intimate chat about practice-based-research and trans filmmaking as methods to think across genre in the wake of his Sundance-winning film <em>Framing Agnes</em>. Bonus, get a sneak peek of Dr Joynt’s latest film project.</p>
+
+                <p class="hums-admission">Free event. Refreshments will be provided.</p>
+
+                <p class="hums-admission">Space is limited so register early!</p>
+
+                <a class="hums-button"
+                    href="https://events.uvic.ca/humanities/event/114137-after-agnes-a-retrospective-in-trans-filmmaking-by"
+                    target="_blank">
+                    Register Here →
+                </a>
+            </div>
+        </article>
 
         <!-- Tuesday: Keynote -->
         <article class="hums-event" id="hums-keynote">
