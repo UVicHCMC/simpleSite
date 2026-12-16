@@ -163,21 +163,24 @@
       <item href="hums-week.html">
         <en>HUMS Week</en>
       </item>
+      <item href="commons-book-club.html">
+        <en>Commons Book Club</en>
+      </item>
     </items>
 
     <items>
       <en>About</en>
+      <item href="about.html">
+        <en>The Commons</en>
+      </item>
       <item href="our-space.html">
         <en>Our Space</en>
-      </item>
-      <item href="resources.html">
-        <en>Resources</en>
       </item>
       <item href="public-hums-grants.html">
         <en>Grants</en>
       </item>
-      <item href="about.html">
-        <en>Staff</en>
+      <item href="resources.html">
+        <en>Resources</en>
       </item>
     </items>
 

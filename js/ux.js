@@ -407,3 +407,225 @@
 
   init();
 })();
+// Commons Book Club calendar options
+
+document.addEventListener("click", event => {
+  const button = event.target.closest(".book-club-calendar");
+
+  if (!button) return;
+
+  const session = button.closest(".book-club-session");
+
+  // Toggle the calendar options if already created
+  const existing = session.querySelector(
+    ".book-club-calendar-options"
+  );
+
+  if (existing) {
+    existing.hidden = !existing.hidden;
+    button.setAttribute("aria-expanded", String(!existing.hidden));
+    return;
+  }
+
+  const date = session.querySelector("time")
+    .getAttribute("datetime");
+
+  const title = "Commons Book Club: " + session.querySelector(
+    ".book-club-session-title"
+  ).textContent.trim();
+
+  const location = "Commons Lounge (Clearihue C305)";
+
+  const day = date.replace(/-/g, "");
+
+  // Victoria time: 12:30pm
+  const start = day + "T193000Z";
+
+  // Editable one-hour placeholder
+  const end = day + "T203000Z";
+
+  const googleURL =
+    "https://calendar.google.com/calendar/render?" +
+    new URLSearchParams({
+      action: "TEMPLATE",
+      text: title,
+      dates: start + "/" + end,
+      location: location
+    });
+
+  const outlookURL =
+  "https://outlook.office.com/calendar/0/deeplink/compose?" +
+  new URLSearchParams({
+    path: "/calendar/action/compose",
+    rru: "addevent",
+    allday: "false",
+    subject: title,
+    startdt: date + "T19:30:00.000Z",
+    enddt: date + "T20:30:00.000Z",
+    location: location
+  }).toString();
+
+  const options = document.createElement("div");
+  options.className = "book-club-calendar-options";
+
+  function addLink(label, url) {
+    const link = document.createElement("a");
+
+    link.textContent = label;
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    options.appendChild(link);
+  }
+
+  addLink("Google Calendar", googleURL);
+  addLink("Outlook Calendar", outlookURL);
+
+  const download = document.createElement("button");
+
+  download.type = "button";
+  download.textContent = "Apple Calendar / Other";
+
+  download.addEventListener("click", () => {
+
+    const escapeICS = text => text
+      .replace(/\\/g, "\\\\")
+      .replace(/\n/g, "\\n")
+      .replace(/;/g, "\\;")
+      .replace(/,/g, "\\,");
+
+    const timestamp = new Date()
+      .toISOString()
+      .replace(/[-:]/g, "")
+      .replace(/\.\d{3}/, "");
+
+    const calendar = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//UVic//Commons Book Club//EN",
+      "CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT",
+      `UID:commons-book-club-${date}@uvic.ca`,
+      `DTSTAMP:${timestamp}`,
+      `DTSTART:${start}`,
+      `SUMMARY:${escapeICS(title)}`,
+      `LOCATION:${escapeICS(location)}`,
+      "END:VEVENT",
+      "END:VCALENDAR"
+    ].join("\r\n") + "\r\n";
+
+    const file = new Blob([calendar], {
+      type: "text/calendar;charset=utf-8"
+    });
+
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = `commons-book-club-${date}.ics`;
+
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  options.appendChild(download);
+
+  button.after(options);
+  button.setAttribute("aria-expanded", "true");
+});
+// Independent Book Club card layout
+
+(() => {
+  function initBookClubLayout() {
+    const schedule = document.querySelector(
+      ".book-club-schedule"
+    );
+
+    if (!schedule || !window.ResizeObserver) return;
+
+    const cards = [...schedule.querySelectorAll(
+      ".book-club-session"
+    )];
+
+    schedule.classList.add("book-club-packed");
+
+    function updateLayout() {
+      const columns = [1, 1];
+
+      const gap = parseFloat(
+        getComputedStyle(document.documentElement).fontSize
+      );
+
+      cards.forEach((card, index) => {
+        const column = index % 2;
+
+        const height = Math.ceil(
+          card.getBoundingClientRect().height + gap
+        );
+
+        card.style.setProperty(
+          "--card-start", columns[column]
+        );
+
+        card.style.setProperty(
+          "--card-rows", height
+        );
+
+        columns[column] += height;
+      });
+    }
+
+    let frame;
+
+    function scheduleUpdate() {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(updateLayout);
+    }
+
+    const observer = new ResizeObserver(scheduleUpdate);
+
+    cards.forEach(card => observer.observe(card));
+
+    window.addEventListener("resize", scheduleUpdate);
+
+    updateLayout();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initBookClubLayout
+    );
+  } else {
+    initBookClubLayout();
+  }
+})();
+// Automatically close calendar menu when event card closes
+
+document.addEventListener("toggle", event => {
+  const details = event.target;
+
+  if (!details.matches(".book-club-session details")) return;
+
+  if (!details.open) {
+    const options = details.querySelector(
+      ".book-club-calendar-options"
+    );
+
+    const button = details.querySelector(
+      ".book-club-calendar"
+    );
+
+    if (options) {
+      options.hidden = true;
+    }
+
+    if (button) {
+      button.setAttribute("aria-expanded", "false");
+    }
+  }
+}, true);

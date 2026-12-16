@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml"
+    id="root"
+    data-page-title="Commons Book Club"
+    data-meta-description="Join the 2027 Commons Book Club at the University of Victoria.">
+
+    <!-- Page banner -->
+    <section class="page-hero full-bleed inherit-page-grid"
+        aria-labelledby="book-club-heading">
+        <div class="page-hero-content">
+            <h1 id="book-club-heading">Critical Humanities Commons
+                <span class="sub-title">Commons Book Club</span>
+            </h1>
+        </div>
+    </section>
+
+    <!-- Featured book -->
+    <section class="book-club-feature breakout"
+        aria-labelledby="book-selection-heading">
+
+        <figure class="book-club-cover">
+            <img src="images/commons-book-club.webp"
+                alt="Cover of Sex Beyond Yes by Quill R Kukla"
+                loading="lazy" decoding="async"/>
+        </figure>
+
+        <div class="book-club-feature-content">
+
+            <p class="book-club-eyebrow">THE 2027 SELECTION</p>
+
+            <h2 id="book-selection-heading">Sex Beyond “Yes”</h2>
+
+            <p class="book-club-subtitle">
+                Pleasure and Agency for Everyone
+            </p>
+
+            <p class="book-club-author">
+                By Quill R Kukla (W.W. Norton, 2025)
+            </p>
+
+            <p>Join us for an afternoon of invigorating conversation as we discuss the 2027 selection for the Commons Book Club.</p>
+
+            <p class="book-club-period">January – March 2027</p>
+
+            <a class="book-club-button"
+                href="#book-club-registration">
+                Join the Book Club →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- About the book -->
+    <section class="book-club-section breakout"
+        aria-labelledby="about-book-heading">
+
+        <h2 id="about-book-heading">About the Book</h2>
+
+        <p>Every discussion of sexual ethics revolves around consent, but is this notion enough to help us understand good sex? How does the dominance of consent help or prevent us from negotiating the complexities of intimacy and pleasure?</p>
+
+        <details class="book-club-expandable">
+            <summary>Read more about the book</summary>
+
+            <p>Georgetown philosopher Quill R Kukla argues that the idea that consent is the gatekeeper between the realms of good and bad sex does not give us the tools we need to navigate pleasure and intimacy. They claim that traditional discussions of consent make no room for the reality that we can have good sex even though we may get drunk or high, or become forgetful with age, or be limited by social pressures and power relationships.</p>
+
+            <p>Kukla explores the ambiguous realms in which sexual agency requires much more than the ability to just say “yes” or “no” to sex. How does consent work for people with dementia, a condition that is also associated with increased libido? Or in sex work, where sexual contracts challenge our traditional conceptions of ethical sex? How can we express our agency when exploring new kinks, where our hesitations and ambivalence are part of the thrill? Or even in everyday sex—where partners inevitably differ in enthusiasm, power dynamics, and experience?</p>
+
+            <p>Challenging readers to think beyond reductive concepts of consent, gender, and freedom, <em>Sex Beyond “Yes”</em> reframes the communication and social support we need to establish sexual relationships founded on genuine respect, open discourse, and unhindered joy.</p>
+
+        </details>
+    </section>
+
+    <!-- Reading schedule -->
+    <section class="book-club-section breakout"
+        aria-labelledby="reading-schedule-heading">
+
+        <h2 id="reading-schedule-heading">Reading Schedule</h2>
+
+        <p>The 2027 Commons Book Club will be facilitated by Dr. Audrey Yap (Philosophy) and Gavin Kierulf (PhD student, CSPT). Refreshments will be provided!</p>
+
+        <div class="book-club-meeting-info">
+            <p><strong>When:</strong> Wednesdays at 12:30pm</p>
+            <p><strong>Where:</strong> Commons Lounge (Clearihue C305)</p>
+        </div>
+
+        <ol class="book-club-schedule">
+
+            <!-- January 20 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-01-20">
+                            <span class="book-club-day">20</span>
+                            <span class="book-club-month">JAN</span>
+                        </time>
+                        <span class="book-club-session-title">Beyond Consent</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>Is consent alone enough to understand ethical sexual relationships? What other considerations are important for understanding pleasure, intimacy and agency?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- January 27 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-01-27">
+                            <span class="book-club-day">27</span>
+                            <span class="book-club-month">JAN</span>
+                        </time>
+                        <span class="book-club-session-title">Sex Talk</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>How can open communication help people navigate intimacy, express their desires, establish boundaries and understand one another?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- February 3 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-02-03">
+                            <span class="book-club-day">03</span>
+                            <span class="book-club-month">FEB</span>
+                        </time>
+                        <span class="book-club-session-title">Scaffolding Good Sex</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>What social conditions, relationships and forms of support help people develop sexual agency and navigate intimacy with mutual respect?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- February 24 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-02-24">
+                            <span class="book-club-day">24</span>
+                            <span class="book-club-month">FEB</span>
+                        </time>
+                        <span class="book-club-session-title">Imperfect Autonomy</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>How do social pressures, personal circumstances and relationships influence our ability to make independent choices? What does autonomy mean when our choices are constrained?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- March 3 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-03-03">
+                            <span class="book-club-day">03</span>
+                            <span class="book-club-month">MAR</span>
+                        </time>
+                        <span class="book-club-session-title">Ambivalence and Agency</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>How can uncertainty, hesitation and mixed feelings coexist with personal agency? How can people communicate and respect uncertainty in intimate relationships?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- March 10 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-03-10">
+                            <span class="book-club-day">10</span>
+                            <span class="book-club-month">MAR</span>
+                        </time>
+                        <span class="book-club-session-title">Extractive Sex and Rape Culture</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>How do unequal power relationships, social expectations and cultural norms contribute to sexual exploitation? What would relationships founded on mutual respect look like?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- March 17 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-03-17">
+                            <span class="book-club-day">17</span>
+                            <span class="book-club-month">MAR</span>
+                        </time>
+                        <span class="book-club-session-title">Sex Work and Sexual Contracts</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>What questions do sexual contracts raise about consent, autonomy, labour and ethical relationships? How might sex work challenge traditional understandings of sexual ethics?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+            <!-- March 24 -->
+            <li class="book-club-session">
+                <details name="book-club-sessions">
+                    <summary>
+                        <time datetime="2027-03-24">
+                            <span class="book-club-day">24</span>
+                            <span class="book-club-month">MAR</span>
+                        </time>
+                        <span class="book-club-session-title">Domination, Submission, and Power Play</span>
+                    </summary>
+
+                    <div class="book-club-session-details">
+                        <h4>Discussion Question</h4>
+
+                        <p>How do power, trust, communication and negotiated boundaries interact in intimate relationships? How can personal agency be maintained within consensual power dynamics?</p>
+
+                        <button type="button" class="book-club-calendar">Add to Calendar</button>
+                    </div>
+                </details>
+            </li>
+
+        </ol>
+    </section>
+
+    <!-- Bonus event -->
+    <section class="book-club-bonus breakout"
+        aria-labelledby="bonus-event-heading">
+
+        <p class="book-club-eyebrow">BONUS EVENT</p>
+
+        <h2 id="bonus-event-heading">
+            Book Club Dinner with Quill R Kukla
+        </h2>
+
+        <p>
+            <time datetime="2027-03-29T18:00">
+                Monday, March 29 · 6:00pm
+            </time>
+        </p>
+
+    </section>
+
+    <!-- Related lecture -->
+    <section class="book-club-section breakout"
+        aria-labelledby="related-lecture-heading">
+
+        <h2 id="related-lecture-heading">Critical Encounters Lansdowne Lecture</h2>
+
+        <h3>Agency, Finitude, and Leaving Well</h3>
+
+        <p>Dr. Kukla will also give the Critical Encounters Lansdowne Lecture on Tuesday March 30 at 3pm.</p>
+
+        <a class="book-club-button"
+            href="https://events.uvic.ca/event/111819-lansdowne-lecture-agency-finitude-and-leaving-well"
+            target="_blank" rel="noopener noreferrer">
+            Event Details →
+        </a>
+
+    </section>
+
+    <!-- Registration -->
+    <section class="book-club-registration breakout"
+        id="book-club-registration"
+        aria-labelledby="registration-heading">
+
+        <div class="book-club-registration-intro">
+
+            <h2 id="registration-heading">Join the Conversation</h2>
+
+            <p>All are invited to participate.</p>
+
+            <div class="book-club-copy-offer">
+
+                <span class="registration-icon registration-icon-book"
+                    aria-hidden="true"></span>
+
+                <div>
+                    <h3>A complimentary book</h3>
+                    <p>For the first 10 students who register.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="book-club-registration-methods">
+
+            <h3>Register Now</h3>
+
+            <a class="book-club-button book-club-email-button"
+                href="mailto:muktalawrence@uvic.ca?subject=Commons%20Book%20Club%20Registration">
+
+                <span class="registration-icon registration-icon-mail"
+                    aria-hidden="true"></span>
+
+                <span>Email Sarah Lawrence →</span>
+
+            </a>
+
+            <div class="book-club-register-divider">
+                <span>OR</span>
+            </div>
+
+            <div class="book-club-in-person">
+
+                <span class="registration-icon registration-icon-clipboard"
+                    aria-hidden="true"></span>
+
+                <p>Sign up at the Commons Lounge whiteboard.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+<!--end of root-->

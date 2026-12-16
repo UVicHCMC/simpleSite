@@ -35,10 +35,6 @@ $breakpoint-xl: 1280px;
         "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho",
         "Noto Serif CJK JP", "Noto Serif JP", "Source Han Serif JP",
         "MS PMincho", serif;
-    --textcol-max-width-tablet: 576px;
-    --textcol-max-width-desktop: 680px;
-    --content-max-width: 1280px;
-    --container-max-width: 1440px;
 }
 //allows text to be accessible but hidden to users who don't need it
 .visually-hidden {
@@ -320,9 +316,6 @@ nav#mainMenu {
 
         &:hover {
             background-color: #fff;
-        }
-
-        &:hover {
             color: var(--site-highlight);
         }
 
@@ -353,24 +346,7 @@ nav#mainMenu {
         inset-block-start: 1rem;
         inset-inline-end: 1rem;
 
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        gap: 0.25rem;
-        padding-inline: 0.75rem;
-        block-size: 2rem;
-        border: 1px solid hsla(72, 31%, 18%, 1);
-        border-radius: 4px;
-        background-color: var(--site-highlight, #c75c2a);
-        text-decoration: none;
         transition: background-color 0.3s ease-in-out;
-        cursor: pointer;
-
-        //invisible at wide widths, phone only
-        @media (width > $tablet) {
-            display: none;
-        }
         //style the span inside it
         & [lang="en"] {
             font-family: var(--font-sans);
@@ -381,23 +357,11 @@ nav#mainMenu {
             transition: color 0.3s ease-in-out;
         }
 
-        &:hover {
-            background-color: #fff;
-        }
 
         &:hover [lang="en"] {
             color: var(--site-highlight);
         }
 
-        //hamburger svg
-        .menu-burger {
-            color: #fff;
-            transition: color 0.3s ease-in-out;
-        }
-
-        &:hover .menu-burger {
-            color: var(--site-highlight);
-        }
     }
 
     //site-logo top and enclosing anchor
@@ -1932,109 +1896,107 @@ figure .portrait {
 // Enhanced navigation dropdowns
 
 #mainMenu .nav-dropdown {
-position: relative;
 
-summary {
-padding: 0.6rem 0;
+  summary {
+    padding: 0.6rem 0;
 
-&:hover {
-text-decoration: underline;
-text-underline-offset: 4px;
-}
-}
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
 
-details[open] > summary {
-text-decoration: underline;
-text-underline-offset: 4px;
-}
+  details[open] > summary {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
 
-ul {
-display: flex;
-flex-direction: column;
-gap: 0.25rem;
-padding: 0.5rem;
-list-style: none;
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    list-style: none;
 
-li {
-width: 100%;
-margin: 0;
-padding: 0;
-}
+    li {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
 
-li a {
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: 0.85rem 1rem;
-color: #10210d;
-font-size: 1rem;
-font-weight: 350;
-text-decoration: none;
-white-space: nowrap;
+    li a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1rem;
+      color: #10210d;
+      font-size: 1rem;
+      font-weight: 350;
+      text-decoration: none;
+      white-space: nowrap;
 
-&::after {
-content: "\203A";
-font-size: 1.2rem;
-margin-left: 1.5rem;
-color: #244a73;
-}
+      &::after {
+        content: "\203A";
+        font-size: 1.2rem;
+        margin-left: 1.5rem;
+        color: #244a73;
+      }
 
-border-radius: 5px;
-transition: background-color 0.15s ease;
+      border-radius: 5px;
+      transition: background-color 0.15s ease;
 
-&:hover,
-&:focus-visible {
-background-color: #e5edf5;
-text-decoration: none;
-}
-}
-}
+      &:hover,
+      &:focus-visible {
+        background-color: #e5edf5;
+        text-decoration: none;
+      }
+    }
+  }
 
-@media (width > $tablet) {
-ul {
-position: absolute;
-top: 100%;
-left: 0;
-min-width: 245px;
-width: max-content;
-background-color: #ffffff;
-border: 1px solid #244a73;
-border-top: 3px solid #244a73;
-border-radius: 6px;
-box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
-z-index: 100;
-}
+  @media (width > $tablet) {
+    ul {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 245px;
+      width: max-content;
+      background-color: #ffffff;
+      border: 1px solid #244a73;
+      border-top: 3px solid #244a73;
+      border-radius: 6px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+      z-index: 100;
+    }
 
-&:nth-last-child(2) ul {
-left: auto;
-right: 0;
-}
+    &:nth-last-child(2) ul {
+      left: auto;
+      right: 0;
+    }
 
-details[open] > ul {
-animation: dropdownReveal 0.18s ease-out;
-}
-}
+    details[open] > ul {
+      animation: dropdownReveal 0.18s ease-out;
+    }
+  }
 }
 
 @keyframes dropdownReveal {
-from {
-opacity: 0;
-transform: translateY(-6px);
-}
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
 
-to {
-opacity: 1;
-transform: translateY(0);
-}
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-#mainMenu .nav-dropdown * {
-animation: none;
-transition: none;
+  #mainMenu .nav-dropdown * {
+    animation: none;
+    transition: none;
+  }
 }
-}
-
 
 // ==========================================
 // HUMS Week 2027
@@ -2054,7 +2016,10 @@ transition: none;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     line-height: 1.1;
     margin: 0.75rem 0;
-    font-weight: 700;
+    font-family: "Glacial Indifference", sans-serif;
+    font-weight: 400;
+    align-items: center;
+    text-align: center;
   }
 
   .hums-hero-date {
@@ -2124,12 +2089,13 @@ transition: none;
 // Main programme
 
 .hums-programme {
-  padding-block: 1rem 3rem;
+  padding-block: 1rem 0;
 
   > h2 {
     color: var(--blue-400);
     font-size: clamp(1.8rem, 3vw, 2.5rem);
     margin-bottom: 2.5rem;
+    text-align: center;
   }
 }
 
@@ -2146,6 +2112,7 @@ transition: none;
   &:last-child {
     border-bottom: none;
     margin-bottom: 0;
+    padding-block-end: 0;
   }
 }
 
@@ -2218,7 +2185,7 @@ transition: none;
 .hums-event-label {
   color: var(--blue-400);
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   margin: 0;
@@ -2226,7 +2193,7 @@ transition: none;
 
 .hums-speakers {
   font-size: 1.05rem;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .hums-event-meta {
@@ -2256,7 +2223,7 @@ transition: none;
   summary {
     cursor: pointer;
     color: var(--blue-400);
-    font-weight: 500;
+    font-weight: 400;
     padding: 0.85rem 0;
 
     &:hover {
@@ -2293,7 +2260,7 @@ a.hums-button {
   color: white;
   padding: 0.75rem 1.3rem;
   border-radius: 4px;
-  font-weight: 500;
+  font-weight: 400;
   font-size: 0.95rem;
   text-decoration: none;
   margin-top: 1rem;
@@ -2310,8 +2277,8 @@ a.hums-button {
 // Unessay call for submissions
 
 .hums-submissions {
-  background-color: var(--blue-400);
-  color: white;
+  background-color: color-mix(in srgb, var(--blue-100) 15%, white);
+  color: var(--blue-400);
   padding-block: 3.5rem;
 
   .hums-submissions-inner {
@@ -2319,22 +2286,22 @@ a.hums-button {
   }
 
   h2 {
-    color: white;
+    color: var(--blue-400);
     font-size: clamp(2rem, 4vw, 3rem);
     margin: 0.75rem 0;
   }
 
   h3 {
-    color: white;
+    color: var(--blue-400);
   }
 
   p {
-    color: white;
+    color: var(--blue-400);
     line-height: 1.7;
   }
 
   .hums-eyebrow {
-    color: white;
+    color: var(--blue-400);
     opacity: 0.9;
   }
 }
@@ -2382,6 +2349,8 @@ a.hums-button {
 .hums-deadline {
   border-top: 1px solid rgba(255, 255, 255, 0.35);
   padding-top: 1.5rem;
+  max-inline-size: 800px;
+  margin-inline: auto;
 
   h3 {
     font-size: 1.7rem;
@@ -2398,6 +2367,7 @@ a.hums-button {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
+  justify-content: center;
 }
 
 a.hums-button-light {
@@ -2472,27 +2442,20 @@ a.hums-button-outline {
 }
 // Match HUMS Week typography with the Commons website
 
-.hums-hero {
-h1 {
-font-family: "Glacial Indifference", sans-serif;
-font-weight: 400;
-}
-
-.hums-hero-date,
-.hums-hero-description,
-.hums-eyebrow {
-font-family: var(--font-sans);
-font-weight: 400;
-}
+.hums-hero .hums-hero-date,
+.hums-hero .hums-hero-description,
+.hums-hero .hums-eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 400;
 }
 
 .hums-programme,
 .hums-submissions {
-h2,
-h3 {
-font-family: var(--font-sans);
-font-weight: 400;
-}
+  h2,
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 400;
+  }
 }
 
 .hums-date-bar,
@@ -2503,84 +2466,51 @@ font-weight: 400;
 .hums-button,
 .hums-prizes,
 .hums-eyebrow {
-font-family: var(--font-sans);
+  font-family: var(--font-sans);
 }
 
-.hums-date-bar strong,
-.hums-event-label,
-.hums-speakers,
-.hums-expandable summary,
-a.hums-button {
-font-weight: 400;
+.hums-date-bar strong {
+  font-weight: 400;
 }
 // HUMS Week layout alignment fixes
 
 .main-wrapper > .hums-programme,
-    .main-wrapper > .hums-date-bar {
+.main-wrapper > .hums-date-bar {
+  grid-column: breakout;
+  inline-size: 100%;
+  max-inline-size: 1100px;
+  margin-inline: auto;
+  justify-self: center;
+}
+
+.main-wrapper > .hums-submissions {
+  grid-column: full;
+  margin-block-end: 0;
+
+  > .hums-submissions-inner {
     grid-column: breakout;
     inline-size: 100%;
     max-inline-size: 1100px;
     margin-inline: auto;
     justify-self: center;
-    }
-
-    .main-wrapper > .hums-submissions {
-    grid-column: full;
-    margin-block-end: 0;
-
-    > .hums-submissions-inner {
-    grid-column: breakout;
-    inline-size: 100%;
-    max-inline-size: 1100px;
-    margin-inline: auto;
-    justify-self: center;
     text-align: center;
-    }
-    }
+  }
+}
 
-    .hums-hero h1 {
-    align-items: center;
-    text-align: center;
-    }
+.hums-hero-description {
+  margin-inline: auto;
+}
 
-    .hums-hero-description {
-    margin-inline: auto;
-    }
+// Remove the white gap above the footer
+body:has(.hums-submissions) footer {
+  margin-block-start: 0;
+}
 
-    .hums-deadline {
-    max-inline-size: 800px;
-    margin-inline: auto;
-    }
+// Visually distinguish submissions from footer HUMS Week
 
-    .hums-submission-actions {
-    justify-content: center;
-    }
+.hums-submissions {
 
-    .hums-programme > h2 {
-    text-align: center;
-    }
-
-    // Remove the white gap above the footer
-    body:has(.hums-submissions) footer {
-    margin-block-start: 0;
-    }
-
-    // Visually distinguish submissions from footer HUMS Week
-
-    .hums-submissions {
-    background-color: color-mix(
-    in srgb, var(--blue-100) 15%, white
-    );
-    color: var(--blue-400);
-
-    h2,
-    h3,
-    p,
-    .hums-eyebrow {
-    color: var(--blue-400);
-    }
-
-    .hums-prize {
+  .hums-prize {
     background-color: white;
     border: 1px solid var(--blue-200);
     box-shadow: var(--shadow-card-subtle);
@@ -2588,84 +2518,84 @@ font-weight: 400;
     strong,
     span,
     small {
-    color: var(--blue-400);
+      color: var(--blue-400);
     }
-    }
+  }
 
-    .hums-deadline {
+  .hums-deadline {
     border-top: 1px solid var(--blue-200);
 
     p a {
-    color: var(--blue-400);
+      color: var(--blue-400);
     }
-    }
+  }
 
-    a.hums-button-light {
+  a.hums-button-light {
     background-color: var(--blue-400);
     border-color: var(--blue-400);
     color: white;
 
     &:hover,
     &:focus-visible {
-    background-color: white;
-    color: var(--blue-400);
+      background-color: white;
+      color: var(--blue-400);
     }
-    }
+  }
 
-    a.hums-button-outline {
+  a.hums-button-outline {
     background-color: transparent;
     border-color: var(--blue-400);
     color: var(--blue-400);
 
     &:hover,
     &:focus-visible {
-    background-color: var(--blue-400);
-    color: white;
+      background-color: var(--blue-400);
+      color: white;
     }
-    }
-    }
+  }
+}
 
-    .hums-intro {
-    text-align: center;
-    margin-block-start: 2rem;
+.hums-intro {
+  text-align: center;
+  margin-block-start: 2rem;
 
-    h2 {
+  h2 {
     font-family: var(--font-sans);
     font-size: var(--font-size-h2);
     color: var(--blue-400);
     margin: 0;
-    }
-    }
-    // Click-to-enlarge event posters
+  }
+}
+// Click-to-enlarge event posters
 
-    .hums-poster-trigger {
-    display: block;
-    width: 100%;
-    padding: 0;
-    border: none;
-    background: transparent;
-    cursor: zoom-in;
+.hums-poster-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
 
-    &:focus-visible {
+  &:focus-visible {
     outline: 3px solid var(--blue-400);
     outline-offset: 4px;
-    }
-    }
+  }
+}
 
-    .hums-lightbox {
-    position: fixed;
-    inset: 0;
-    margin: auto;
-    width: fit-content;
-    height: fit-content;
-    max-width: 98vw;
-    max-height: 98vh;
-    padding: 0;
-    border: none;
-    background: transparent;
-    overflow: visible;
+.hums-lightbox {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  max-width: 98vw;
+  max-height: 98vh;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: visible;
 
-    img {
+  img {
     display: block;
     width: auto;
     height: auto;
@@ -2673,63 +2603,683 @@ font-weight: 400;
     max-height: 77vh;
     object-fit: contain;
     border-radius: 4px;
-    }
+  }
 
-    &::backdrop {
+  &::backdrop {
     background-color: rgba(0, 0, 0, 0.85);
     cursor: zoom-out;
-    }
-    }
+  }
+}
 
-    // Consistent HUMS Week typography
+// Consistent HUMS Week typography
 
-    .hums-programme,
-    .hums-submissions,
-    .hums-date-bar,
-    .hums-intro {
+.hums-programme,
+.hums-submissions,
+.hums-date-bar,
+.hums-intro {
+  font-family: var(--font-sans);
+
+  p,
+  li,
+  a,
+  span,
+  strong,
+  em,
+  small,
+  summary,
+  figcaption,
+  button {
     font-family: var(--font-sans);
+  }
+}
 
-    p,
-    li,
-    a,
-    span,
-    strong,
-    em,
-    small,
-    summary,
-    figcaption,
-    button {
-    font-family: var(--font-sans);
-    }
-    }
+.hums-event-content h4 {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-h3);
+  color: var(--blue-400);
+  margin-block: 1.5rem 0.75rem;
+}
 
-    .hums-event-content h4 {
-    font-family: var(--font-sans);
-    font-size: var(--font-size-h3);
-    color: var(--blue-400);
-    margin-block: 1.5rem 0.75rem;
-    }
+.hums-event-content > ul {
+  padding-inline-start: 1.5rem;
 
-    .hums-event-content > ul {
-    padding-inline-start: 1.5rem;
-
-    li {
+  li {
     margin-block: 0.5rem;
     line-height: 1.6;
-    }
+  }
+}
+
+// Footer spacing on HUMS Week
+
+body:has(.hums-programme) footer {
+  margin-block-start: 3rem;
+}
+
+// ==========================================
+// Commons Book Club
+// ==========================================
+
+.main-wrapper > .book-club-feature,
+.main-wrapper > .book-club-section,
+.main-wrapper > .book-club-bonus,
+.main-wrapper > .book-club-registration {
+  grid-column: breakout;
+  inline-size: 100%;
+  max-inline-size: 1100px;
+  margin-inline: auto;
+  justify-self: center;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+// Featured book section
+
+.book-club-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 3rem;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  margin-block: 2rem;
+  background-color: color-mix(in srgb, var(--blue-400) 8%, white);
+  border-bottom: 3px solid var(--blue-400);
+}
+
+.book-club-cover {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  }
+}
+
+.book-club-feature-content {
+  h2 {
+    font-family: var(--font-sans);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--blue-400);
+    margin-block: 0.5rem;
+  }
+}
+
+.book-club-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--blue-400);
+}
+
+.book-club-subtitle {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  line-height: 1.4;
+  color: var(--blue-400);
+  margin-block: 0.5rem 1rem;
+}
+
+.book-club-author {
+  font-size: 1rem;
+  margin-block-end: 1.5rem;
+}
+
+.book-club-period {
+  font-weight: 500;
+  margin-block: 1.5rem;
+}
+
+// General content sections
+
+.book-club-section {
+  padding-block: 2rem;
+
+  h2 {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    color: var(--blue-400);
+    margin-block-end: 1.25rem;
+  }
+
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 500;
+  }
+
+  p {
+    line-height: 1.75;
+  }
+}
+
+// Expandable book description
+
+.book-club-expandable {
+  margin-block: 1.5rem;
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--blue-400) 25%, white);
+
+  summary {
+    padding-block: 1rem;
+    color: var(--blue-400);
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  p {
+    margin-block: 1rem;
+  }
+}
+
+// Meeting information
+
+.book-club-meeting-info {
+  padding: 1rem 1.5rem;
+  margin-block: 1.5rem;
+  border-left: 3px solid var(--blue-400);
+  background-color: color-mix(in srgb, var(--blue-400) 6%, white);
+
+  p {
+    margin-block: 0.25rem;
+  }
+}
+
+// Reading schedule cards
+
+.book-club-schedule {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin-block: 1rem 2rem;
+  align-items: start;
+}
+
+.book-club-session {
+  display: block;
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  border: 1px solid
+    color-mix(in srgb, var(--blue-400) 25%, white);
+  background-color: white;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: color-mix(in srgb, var(--blue-400) 5%, white);
+  }
+
+  time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 0 65px;
+    color: var(--blue-400);
+    border-right: 1px solid
+      color-mix(in srgb, var(--blue-400) 25%, white);
+    padding-right: 1rem;
+  }
+
+  h3 {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--blue-400);
+  }
+  details {
+    width: 100%;
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    min-height: 110px;
+    padding: 1.5rem;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.2s ease;
+
+    &::-webkit-details-marker {
+      display: none;
     }
 
-    // Reduce spacing above the footer on HUMS Week
-
-    .hums-programme {
-    padding-block-end: 0;
+    &::after {
+      content: "+";
+      flex-shrink: 0;
+      margin-left: auto;
+      color: var(--blue-400);
+      font-size: 1.5rem;
+      font-weight: 400;
     }
 
-    .hums-event:last-child {
-    padding-block-end: 0;
-    margin-block-end: 0;
+    &:hover {
+      background-color: #edf3f8;
     }
 
-    body:has(.hums-programme) footer {
-    margin-block-start: 3rem;
+    &:focus-visible {
+      outline: 3px solid var(--blue-300);
+      outline-offset: -3px;
     }
+  }
+
+  details[open] summary {
+    background-color: #edf3f8;
+  }
+
+  details[open] summary::after {
+    content: "−";
+  }
+}
+
+.book-club-day {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.book-club-month {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  margin-top: 0.25rem;
+}
+
+// Bonus dinner feature
+
+.book-club-bonus {
+  background-color: var(--blue-400);
+  color: white;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  margin-block: 2rem;
+
+  h2 {
+    color: white;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    margin-block: 0.75rem;
+  }
+
+  p {
+    color: white;
+  }
+
+  .book-club-eyebrow {
+    color: white;
+    opacity: 0.85;
+  }
+}
+
+// Registration section
+
+.book-club-registration {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(2rem, 5vw, 4rem);
+  padding: clamp(2rem, 5vw, 3.5rem);
+  background-color: color-mix(in srgb, var(--blue-400) 8%, white);
+  border-top: 3px solid var(--blue-400);
+  margin-block: 2rem 3rem;
+  scroll-margin-top: 2rem;
+
+  h2 {
+    color: var(--blue-400);
+    font-family: var(--font-sans);
+    font-weight: 500;
+  }
+
+  p {
+    line-height: 1.75;
+  }
+}
+
+// Registration and event buttons
+
+a.book-club-button {
+  display: inline-block;
+  padding: 0.85rem 1.5rem;
+  margin-block: 0.75rem;
+  background-color: var(--blue-400);
+  color: white;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: color-mix(in srgb, var(--blue-400) 80%, black);
+    color: white;
+  }
+}
+
+// Reduced-motion support
+
+@media (prefers-reduced-motion: reduce) {
+  .book-club-session,
+  a.book-club-button,
+  .book-club-session summary {
+    transition: none;
+  }
+}
+// ==========================================
+// Expandable Book Club session cards
+// ==========================================
+
+.book-club-schedule-hint {
+  color: var(--grey-600);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.book-club-session-title {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--blue-400);
+}
+
+.book-club-session-details {
+  padding: 1.5rem;
+  background-color: #edf3f8;
+  border-top: 1px solid #cbd1d8;
+
+  h4 {
+    color: var(--blue-400);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    color: var(--grey-800);
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 0.75rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .book-club-feature {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .book-club-cover img {
+    max-width: 220px;
+  }
+
+  .book-club-schedule {
+    grid-template-columns: 1fr;
+  }
+
+  .book-club-session summary {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .book-club-session-details {
+    padding: 1rem;
+  }
+}
+
+// Book Club calendar button
+
+.book-club-calendar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  margin-top: 0.5rem;
+  background-color: var(--blue-400);
+  color: white;
+  border: 1px solid var(--blue-400);
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v4M16 2v4M3 10h18M21 12V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7M18 14v8M14 18h8'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background-color: white;
+    color: var(--blue-400);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--blue-300);
+    outline-offset: 3px;
+  }
+}
+// Independent Book Club columns
+
+@media (min-width: 701px) {
+  .book-club-schedule.book-club-packed {
+    grid-template-rows: none;
+    grid-auto-rows: 1px;
+    row-gap: 0;
+  }
+
+  .book-club-packed > .book-club-session {
+    grid-row: var(--card-start, auto) / span var(--card-rows, 126);
+    align-self: start;
+  }
+
+  .book-club-packed > .book-club-session:nth-child(odd) {
+    grid-column: 1;
+  }
+
+  .book-club-packed > .book-club-session:nth-child(even) {
+    grid-column: 2;
+  }
+}
+// Calendar selection menu
+
+.book-club-calendar-options {
+  display: flex;
+  flex-direction: column;
+  max-width: 280px;
+  margin-top: 0.75rem;
+  background-color: white;
+  border: 1px solid var(--blue-400);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card-subtle);
+
+  &[hidden] {
+    display: none;
+  }
+
+  a,
+  button {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background-color: white;
+    color: var(--blue-400);
+    border: none;
+    border-bottom: 1px solid #d8e0e7;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #e5edf5;
+    }
+  }
+}
+// Refined Book Club registration section
+
+.book-club-copy-offer {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 2rem;
+
+  h3 {
+    color: var(--blue-400);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: var(--grey-600);
+  }
+}
+
+.book-club-registration-methods {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: clamp(1.5rem, 4vw, 3rem);
+  border-left: 1px solid #c5cfd9;
+
+  h3 {
+    color: var(--blue-400);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+  }
+
+  .book-club-button {
+    margin-block: 0.5rem;
+  }
+}
+
+.book-club-register-divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  margin-block: 1.5rem;
+  color: var(--grey-600);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #c5cfd9;
+  }
+}
+
+@media (max-width: 768px) {
+  .book-club-registration {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .book-club-registration-methods {
+    border-left: none;
+    border-top: 1px solid #c5cfd9;
+    padding-left: 0;
+    padding-top: 2rem;
+  }
+}
+// Book Club registration refinements
+
+.book-club-registration-intro {
+  align-self: start;
+}
+
+.book-club-registration-intro h2,
+.book-club-registration-methods > h3 {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 1.25rem;
+}
+
+a.book-club-email-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block: 0.25rem;
+}
+
+.book-club-in-person {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+// Registration icons
+
+.registration-icon {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+// Open book icon
+
+.registration-icon-book {
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--blue-400);
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14M3 18V5a1 1 0 0 1 1-1h3a5 5 0 0 1 5 3 5 5 0 0 1 5-3h3a1 1 0 0 1 1 1v13h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3z'/%3E%3C/svg%3E");
+}
+
+// Email icon
+
+.registration-icon-mail {
+  width: 1.25rem;
+  height: 1.25rem;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='m2 6 10 7 10-7'/%3E%3C/svg%3E");
+}
+
+// Clipboard and pen icon
+
+.registration-icon-clipboard {
+  width: 2rem;
+  height: 2rem;
+  color: var(--blue-400);
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='8' y='2' width='8' height='4' rx='1'/%3E%3Cpath d='M16 4h2a2 2 0 0 1 2 2v3M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7M8 10h7M8 14h3M15 17l5-5 2 2-5 5-3 1z'/%3E%3C/svg%3E");
+}
