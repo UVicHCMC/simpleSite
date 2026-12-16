@@ -757,8 +757,7 @@ html:not(#index) .text-column {
 footer {
     --footer-bg-color: var(--site-highlight);
     margin-block-start: 6rem;
-    padding-block: 2rem;
-
+    padding-block: 3rem 2rem;
     background-color: var(--footer-bg-color);
 }
 
@@ -769,37 +768,108 @@ footer {
     color: #fff;
 }
 
-.footer-wrapper,
-.footer-list {
+.footer-wrapper {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 1rem;
-    list-style-type: none;
+}
 
-    & a {
-        text-decoration: none;
-        color: #fff;
+.footer-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 4rem;
+    inline-size: 100%;
+    max-inline-size: 850px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
+    list-style: none;
+}
 
-        &:hover {
-            text-decoration: underline;
-            color: #fff;
-        }
-    }
+.footer-nav-group {
+    list-style: none;
+    min-inline-size: 0;
+}
+
+.footer-nav-group .footer-nav-heading {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 650;
+    color: #fff;
+    margin-block-end: 1.25rem;
+}
+
+.footer-nav-group ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-nav-group li {
+    margin: 0;
+    padding: 0;
+}
+
+.footer-list a {
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.85);
+    transition: color 0.2s ease;
+}
+
+.footer-list a:hover,
+.footer-list a:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-list a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
 .footer-accent-container {
-    margin-block-start: 3rem;
+    margin-block-start: 2.5rem;
+    padding-block-start: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.footer-accent-container::before {
+    content: "";
+    display: block;
+    inline-size: min(850px, 90%);
+    block-size: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin-block-end: 2rem;
 }
 
 .logo-footer {
     width: 50px;
     height: auto;
 }
+
+// Responsive footer layout
+@media (max-width: 600px) {
+    .footer-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+        padding-inline: 2rem;
+    }
+
+    .footer-nav-group .footer-nav-heading {
+        margin-block-end: 0.8rem;
+    }
+
+    footer {
+        padding-block: 2.5rem 2rem;
+    }
+}
+
 .hero {
     align-content: center;
 }
